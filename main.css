@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+/* --- Завдання 1: Слайдер --- */
+.slider {
+  max-width: 400px;
+  margin: 0 auto 80px auto;
+  text-align: center;
+}
+
+.slider__input {
+  width: 100%;
+}
+
+.slider__image {
+  display: block;
+  margin: 20px auto;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+/* --- Завдання 2: Переміщення блока --- */
+#box {
+  width: 50px;
+  height: 50px;
+  background-color: red;
+  position: absolute;
+  top: 400px;
+  left: 100px;
+  transition: transform 0.1s ease;
+}
